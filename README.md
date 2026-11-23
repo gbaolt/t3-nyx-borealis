@@ -3,9 +3,8 @@
 A variant of the [Nyx](https://www.t3skins.dev/skins/nyx/skin.json) skin for T3 Code:
 
 - Solid black app sidebar and settings sidebar (no glass/transparency).
-- Aurora Sky's starry "nightly" banner at the top of the sidebar ([Aurora Sky](https://www.t3skins.dev/skins/aurora-sky/skin.json)).
-- The environment version pill is hidden.
-- The banner shows only when Settings → Appearance → Environment identification is not **None**.
+- Restore T3 Code default Nightly artwork.
+- The artwork shows only when Settings → Appearance → Environment identification is not **None**.
   (Custom themes can't tell "Nightly artwork", "Dev artwork" and "Version pill" apart, since T3 Code shows the pill for all three.)
 
 ## Install
