@@ -16,6 +16,6 @@ Copy `nyx-solid.json` into your T3 Code themes folder, then pick **Nyx Solid** i
 - macOS / Linux: `~/.t3/userdata/themes/`
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/chef0111/t3code-nyx-solid/main/nyx-solid.json -o ~/.t3/userdata/themes/nyx-solid.json
+curl -fsSL https://raw.githubusercontent.com/gbaolt/t3code-nyx-solid/main/nyx-solid.json -o ~/.t3/userdata/themes/nyx-solid.json
 ```
 (The raw URL only works without auth if the repo is public.)
