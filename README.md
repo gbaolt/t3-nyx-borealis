@@ -2,10 +2,9 @@
 
 A variant of the [Nyx](https://www.t3skins.dev/skins/nyx/skin.json) skin for T3 Code:
 
-- Solid black app sidebar and settings sidebar (no glass/transparency).
-- Restore T3 Code default Nightly artwork.
-- The artwork shows only when Settings → Appearance → Environment identification is not **None**.
-  (Custom themes can't tell "Nightly artwork", "Dev artwork" and "Version pill" apart, since T3 Code shows the pill for all three.)
+- Solid black app sidebar and settings sidebar (no glass/transparency), with a subtle indigo top-edge wash (`64px`).
+- Styled version pill at the top of the sidebar (replaces the Nightly artwork banner).
+- Compact model picker from [Nyx Plus](https://github.com/Deepusleepy/t3-nyx-theme).
 
 ## Install
 
