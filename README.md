@@ -2,7 +2,7 @@
 
 A variant of the [Nyx](https://www.t3skins.dev/skins/nyx/skin.json) skin for T3 Code:
 
-- Solid black app sidebar and settings sidebar (no glass/transparency), with a subtle indigo top-edge wash (`64px`).
+- Solid black app sidebar and settings sidebar (no glass/transparency), with a pixel-block indigo top-edge wash that matches the LED background grid.
 - Styled version pill at the top of the sidebar (replaces the Nightly artwork banner).
 - Compact model picker from [Nyx Plus](https://github.com/Deepusleepy/t3-nyx-theme).
 
